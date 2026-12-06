@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rossa Earliana | Portofolio</title>
+  <meta name="description" content="Website portofolio pribadi Rossa Earliana, mahasiswa Sistem Informasi Universitas Pamulang.">
+  <!-- Framework: Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navMenu" data-bs-offset="90" tabindex="0">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">rossa<span>.earliana</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang Saya</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Kemampuan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Proyek</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+          <li class="nav-item"><button id="themeToggle" class="btn btn-sm theme-btn" aria-label="Ganti tema"><i class="bi bi-moon-stars"></i></button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="hero-hello">Halo, saya</p>
+            <h1 class="hero-name">Rossa Earliana</h1>
+            <p class="hero-role">Saya Mahasiswa Sistem Informasi yang membangun website dan merancang sistem <span id="typed" aria-live="polite"></span><span class="cursor">|</span></p>
+            <p class="hero-text">Mahasiswa yang suka membangun website yang rapi, cepat, dan nyaman dipakai di layar apa pun.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#projects" class="btn btn-main">Lihat proyek</a>
+              <a href="#contact" class="btn btn-outline-main">Hubungi saya</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <img src="img/profile.jpg" alt="Foto profil Rossa Earliana" class="hero-photo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Tentang saya</h2>
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <p>Saya mahasiswa Program Studi Sistem Informasi di Universitas Pamulang. Saya mulai belajar pemrograman web lewat mata kuliah Pemrograman Web 1 dan sekarang rutin membuat proyek kecil untuk melatih kemampuan.</p>
+            <p>Saya senang mengubah desain menjadi halaman yang berfungsi, dan terus belajar menulis kode yang bersih dan mudah dibaca orang lain.</p>
+          </div>
+          <div class="col-lg-5">
+            <ul class="info-list">
+              <li><span>Nama lengkap</span> Rossa Earliana</li>
+              <li><span>Kampus</span> Universitas Pamulang</li>
+              <li><span>Jurusan</span> Sistem Informasi</li>
+              <li><span>Domisili</span> Serang, Banten</li>
+              <li><span>Email</span> rossaearliana@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Kemampuan</h2>
+        <div class="row g-4" id="skillList">
+          <div class="col-md-6"><div class="skill-label"><span>HTML</span><span>90%</span></div><div class="progress"><div class="progress-bar" data-value="90"></div></div></div>
+          <div class="col-md-6"><div class="skill-label"><span>CSS</span><span>80%</span></div><div class="progress"><div class="progress-bar" data-value="80"></div></div></div>
+          <div class="col-md-6"><div class="skill-label"><span>JavaScript</span><span>70%</span></div><div class="progress"><div class="progress-bar" data-value="70"></div></div></div>
+          <div class="col-md-6"><div class="skill-label"><span>Bootstrap</span><span>80%</span></div><div class="progress"><div class="progress-bar" data-value="80"></div></div></div>
+          <div class="col-md-6"><div class="skill-label"><span>Git &amp; GitHub</span><span>65%</span></div><div class="progress"><div class="progress-bar" data-value="65"></div></div></div>
+          <div class="col-md-6"><div class="skill-label"><span>UI/UX dasar</span><span>60%</span></div><div class="progress"><div class="progress-bar" data-value="60"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Proyek</h2>
+        <div class="filter-bar" role="group" aria-label="Filter proyek">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="js">JavaScript</button>
+          <button class="filter-btn" data-filter="desain">Desain</button>
+        </div>
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-6 col-lg-4 project" data-cat="web">
+            <article class="project-card"><div class="project-thumb t1"><i class="bi bi-cup-hot"></i></div><div class="project-body">
+              <h3>Website Kedai Kopi</h3><p>Landing page kedai kopi dengan menu, galeri, dan lokasi.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 project" data-cat="js">
+            <article class="project-card"><div class="project-thumb t2"><i class="bi bi-check2-square"></i></div><div class="project-body">
+              <h3>Aplikasi To-Do List</h3><p>Catat, centang, dan hapus tugas harian. Data tersimpan di browser.</p>
+              <div class="tags"><span>JavaScript</span><span>localStorage</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 project" data-cat="js">
+            <article class="project-card"><div class="project-thumb t3"><i class="bi bi-calculator"></i></div><div class="project-body">
+              <h3>Kalkulator Sederhana</h3><p>Kalkulator dengan operasi dasar dan dukungan keyboard.</p>
+              <div class="tags"><span>HTML</span><span>JavaScript</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 project" data-cat="web">
+            <article class="project-card"><div class="project-thumb t4"><i class="bi bi-cloud-sun"></i></div><div class="project-body">
+              <h3>Aplikasi Cuaca</h3><p>Menampilkan cuaca kota yang dicari memakai API publik.</p>
+              <div class="tags"><span>JavaScript</span><span>API</span><span>Bootstrap</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 project" data-cat="desain">
+            <article class="project-card"><div class="project-thumb t5"><i class="bi bi-phone"></i></div><div class="project-body">
+              <h3>Desain UI Aplikasi Kampus</h3><p>Rancangan antarmuka aplikasi jadwal kuliah di Figma.</p>
+              <div class="tags"><span>Figma</span><span>UI/UX</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 project" data-cat="web">
+            <article class="project-card"><div class="project-thumb t6"><i class="bi bi-person-badge"></i></div><div class="project-body">
+              <h3>Website Portofolio</h3><p>Website yang sedang kamu lihat, dibuat untuk tugas Pemrograman Web 1.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+              <a href="#" class="project-link">Lihat proyek <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Kontak</h2>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <p>Punya pertanyaan atau ingin berkolaborasi? Kirim pesan lewat formulir atau hubungi saya langsung.</p>
+            <ul class="contact-list">
+              <li><i class="bi bi-envelope"></i> rossaearliana@gmail.com</li>
+              <li><i class="bi bi-telephone"></i> 0813-1132-2625</li>
+              <li><i class="bi bi-geo-alt"></i> Serang, Banten</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" novalidate>
+              <div class="mb-3"><label for="name" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Isi nama kamu.</div></div>
+              <div class="mb-3"><label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Isi alamat email yang valid.</div></div>
+              <div class="mb-3"><label for="message" class="form-label">Pesan</label>
+                <textarea class="form-control" id="message" rows="4" required minlength="10"></textarea>
+                <div class="invalid-feedback">Tulis pesan minimal 10 karakter.</div></div>
+              <button type="submit" class="btn btn-main">Kirim pesan</button>
+              <div id="formAlert" class="alert alert-success mt-3 d-none" role="status">Pesan terkirim. Terima kasih!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span id="year"></span> Rossa Earliana. Dibuat untuk tugas Pemrograman Web 1.</p>
+      <div class="social">
+        <a href="https://rossaearliana-web.github.io/WebPortofolio/" target="_blank" rel="noopener"= aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/rossa-earliana-68b766310?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/rrossaearl_?lqvp=OG9zbDJkN21yeTV3" target="_blank" rel="noopener"= aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
